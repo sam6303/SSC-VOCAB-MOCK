@@ -1547,6 +1547,88 @@
         }
 
         .file-input-styled {
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px dashed var(--border-strong);
+            border-radius: var(--radius-sm);
+            background: #ffffff;
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            cursor: pointer;
+        }
+
+        .modal-footer {
+            padding: 14px 22px;
+            background: var(--bg-subtle);
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .modal-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .modal-stat-card {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            padding: 12px;
+            text-align: center;
+        }
+
+        .modal-stat-card .lbl {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+
+        .modal-stat-card .num {
+            font-size: 1.3rem;
+            font-weight: 800;
+            margin-top: 2px;
+            color: var(--text-primary);
+        }
+
+        /* ==================== RESPONSIVE MOBILE & TABLET ==================== */
+        @media (max-width: 900px) {
+            .mobile-palette-toggle {
+                display: inline-flex;
+            }
+            .palette-sidebar {
+                position: fixed;
+                top: 0;
+                right: 0;
+                bottom: 0;
+                width: 300px;
+                max-width: 85vw;
+                transform: translateX(100%);
+                transition: transform 0.22s ease;
+                box-shadow: var(--shadow-lg);
+                z-index: 40;
+            }
+            .palette-sidebar.open {
+                transform: translateX(0);
+            }
+            .palette-mobile-head {
+                display: flex;
+            }
+            .palette-backdrop.open {
+                display: block;
+            }
+            .question-panel {
+                width: 100%;
+            }
+            .exam-name {
+                max-width: 150px;
+            }
+        }
+
         @media (max-width: 767px) {
             .question-bottombar {
                 height: auto;
